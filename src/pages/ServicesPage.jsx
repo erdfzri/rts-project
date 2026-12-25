@@ -54,7 +54,7 @@ export default function ServicesPage() {
       </main>
       <Footer lang={lang} homeUrl={HOME_URL} />
       <ScrollTopButton label={common[lang]['to-top']} />
-      <ChatWidget lang={lang} />
+      <ChatWidget lang={lang} serviceId={serviceId} />
     </>
   );
 }

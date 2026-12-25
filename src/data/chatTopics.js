@@ -1,8 +1,8 @@
 /**
  * What the chat assistant recognises, in both languages.
  *
- * Groups are tried in order, so "harga website" is about price, not websites,
- * and "halo, mau bikin website" is about websites, not a greeting.
+ * Groups are tried in order (questions, subjects, small talk), so "harga
+ * website" is about price, and "halo, mau bikin website" about websites.
  * Within a group the topic with the most matching words wins.
  * A trailing * matches any ending: "revisi*" also finds "revisinya".
  *
@@ -30,7 +30,7 @@ export const CHAT_TOPICS = [
       'quote', 'quotation', 'penawaran*', 'fee*', 'expensive', 'cheap*', 'paket*', 'package*',
     ],
     duration: [
-      'berapa lama', 'brp lama', 'lama pengerjaan*', 'waktu pengerjaan*', 'berapa hari', 'berapa minggu',
+      'berapa lama', 'brp lama', 'waktu*', 'lamanya', 'how fast', 'time', 'lama pengerjaan*', 'waktu pengerjaan*', 'berapa hari', 'berapa minggu',
       'berapa bulan', 'kapan selesai*', 'kapan jadi*', 'deadline*', 'durasi pengerjaan*', 'how long',
       'how many days', 'how many weeks', 'timeline*', 'turnaround', 'estimasi waktu*', 'jadwal*', 'schedule*',
     ],
@@ -71,9 +71,48 @@ export const CHAT_TOPICS = [
   },
   {
     thanks: ['terima kasih', 'terimakasih', 'makasih*', 'thanks', 'thank you', 'thx', 'nuhun', 'suwun'],
+    ack: ['ya', 'iya', 'yap', 'oke', 'ok', 'okay', 'boleh', 'sip', 'siap', 'baik', 'yes', 'sure', 'tidak', 'nggak', 'gak', 'no'],
     greeting: [
       'halo*', 'hallo*', 'hai', 'hi', 'hello', 'hey', 'pagi', 'siang', 'sore', 'malam', 'assalamualaikum*',
       'permisi*', 'good morning', 'good afternoon', 'good evening', 'tes', 'test', 'ping', 'p',
     ],
   },
 ];
+
+/** Questions to suggest after a topic; the wording is in locales/chatbot.json. */
+export const FOLLOW_UPS = {
+  services: ['website', 'mobile', 'content', 'start'],
+  content: ['price', 'duration', 'editing', 'start'],
+  editing: ['price', 'revisions', 'formats', 'start'],
+  visuals: ['price', 'duration', 'revisions', 'start'],
+  website: ['price', 'duration', 'maintenance', 'start'],
+  mobile: ['price', 'duration', 'tools', 'start'],
+  system: ['price', 'duration', 'maintenance', 'start'],
+  difference: ['website', 'mobile', 'start'],
+  price: ['start', 'duration', 'revisions'],
+  duration: ['start', 'price', 'clients'],
+  default: ['services', 'price', 'duration', 'clients', 'start'],
+};
+
+/** First suggestions on each service page. */
+export const PAGE_SUGGESTIONS = {
+  'video-editor': ['content', 'formats', 'revisions', 'price', 'start'],
+  'web-app': ['website', 'mobile', 'maintenance', 'price', 'start'],
+};
+
+/** Everyday words that show which language a visitor writes in. */
+export const LANGUAGE_WORDS = {
+  id: [
+    'apa', 'apakah', 'berapa*', 'brp', 'bagaimana', 'gimana', 'gmn', 'bisa', 'saya', 'aku', 'mau', 'ingin', 'untuk',
+    'yang', 'dan', 'di', 'ada', 'buat', 'bikin', 'kalau', 'kalo', 'dengan', 'ini', 'itu', 'tidak', 'ga', 'gak',
+    'nggak', 'dong', 'ya', 'iya', 'kalian', 'anda', 'siapa', 'kapan', 'dimana', 'mana', 'butuh', 'halo', 'makasih',
+    'terima', 'kasih', 'lama', 'harga*', 'biaya*', 'cara', 'layanan', 'jasa', 'aplikasi*', 'sistem', 'konten',
+    'klien', 'beda*', 'minta', 'boleh', 'tolong', 'selamat', 'proyek', 'pesan', 'waktu*', 'revisi*', 'batal',
+  ],
+  en: [
+    'what', 'how', 'do', 'does', 'you', 'your', 'is', 'are', 'the', 'a', 'an', 'can', 'i', 'we', 'my', 'want', 'need',
+    'to', 'for', 'much', 'long', 'who', 'where', 'when', 'which', 'with', 'of', 'and', 'have', 'would', 'like',
+    'please', 'hello', 'thanks', 'thank', 'price*', 'cost*', 'service*', 'app', 'apps', 'content', 'client*', 'make',
+    'build', 'it', 'there', 'good', 'project', 'yes', 'sure', 'about', 'tell', 'me', 'cancel',
+  ],
+};
