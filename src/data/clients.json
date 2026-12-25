@@ -1,0 +1,200 @@
+[
+  {
+    "name": "New Live Entertainment",
+    "image": "img/nle.png",
+    "darkLogo": true,
+    "work": "Live Event",
+    "description": {
+      "id": "Visual LED, after movie, dan konten promosi untuk konser dan festival.",
+      "en": "LED visuals, after movies, and promotional content for concerts and festivals."
+    },
+    "projects": {
+      "Content Edited": [
+        "Visual LED: Sameday Editing, Overture, Special Treatment, Credit Title, Sponsor Promotions",
+        "Social Media Promotion",
+        "Visual Booth / Gate in Venue Event",
+        "Youtube Official New Live Entertainment: After Movie, Recap, BTS, Special Content"
+      ],
+      "Events": [
+        "36th Anniversary Special Concert of Kahitna",
+        "60th Journey of TVRI",
+        "Wattr World (Netherlands)",
+        "Birukan Langit Indonesia Festival",
+        "Noah DekadeXperience",
+        "JISPHORIA",
+        "Pengabdi Pesta vol.2",
+        "YPI Press Conference Ms.Cindy May Mc Guire",
+        "25th SNJ First Viewing Circus Concerto",
+        "Jakarta Concert Week",
+        "Yovie Widianto Billion Songs Concert",
+        "New Live Show",
+        "50th HUT KNPI",
+        "Circus Concerto feat Noah",
+        "Circus Concerto feat BCL",
+        "Pengabdi Pesta Vol.3",
+        "26th AMI AWARDS"
+      ]
+    }
+  },
+  {
+    "name": "AHHA",
+    "image": "img/ahha.png",
+    "darkLogo": true,
+    "work": "Digital Content",
+    "description": {
+      "id": "Konten YouTube untuk AH Corp dan Viral Management.",
+      "en": "YouTube content for AH Corp and Viral Management."
+    },
+    "projects": {
+      "YouTube Channel": [
+        "Atta Halilintar",
+        "Aurel Hermansyah",
+        "AH Podcast",
+        "Thoriq Halilintar",
+        "Fahmi Nur Muhammad",
+        "Katak Bizer",
+        "Xposur Media",
+        "Axel Matthew"
+      ]
+    }
+  },
+  {
+    "name": "Modinity Fashion Parade",
+    "image": "img/mfp.jpg",
+    "darkLogo": false,
+    "inset": true,
+    "work": "Fashion Event",
+    "description": {
+      "id": "Video highlight dan teaser untuk Modinity Fashion Parade.",
+      "en": "Highlight and teaser videos for Modinity Fashion Parade."
+    }
+  },
+  {
+    "name": "Pertamina",
+    "image": "img/pertamina.jpg",
+    "darkLogo": false,
+    "inset": true,
+    "work": "Campaign",
+    "description": {
+      "id": "Video kampanye energi nasional dan dokumentasi program CSR Pertamina.",
+      "en": "National energy campaign videos and documentation of Pertamina's CSR program."
+    }
+  },
+  {
+    "name": "IMAGINACTION",
+    "image": "img/imaginAction.jpg",
+    "darkLogo": true,
+    "work": "Live Event",
+    "description": {
+      "id": "Same-day editing, visual LED, dan konten promosi untuk acara.",
+      "en": "Same-day editing, LED visuals, and promotional content for events."
+    },
+    "projects": {
+      "Content Edited": [
+        "Visual LED : Sameday Editing, Overture, Special Treatment, Credit Title, Sponsor Promotions",
+        "Social Media Promotion",
+        "Visual Booth / Gate in Venue Event",
+        "Youtube Official New Live Entertainment : After Movie, Recap, BTS, Special Content"
+      ],
+      "Events": [
+        "HSS Series 5 Break Time Show",
+        "Winter Concert",
+        "Telkomsel Media Gathering"
+      ]
+    }
+  },
+  {
+    "name": "Castrol",
+    "image": "img/castrol.png",
+    "darkLogo": false,
+    "work": "Commercial",
+    "description": {
+      "id": "Video promosi pelumas otomotif Castrol untuk kampanye digital dan iklan.",
+      "en": "Promotional videos for Castrol automotive lubricants, for digital campaigns and advertising."
+    }
+  },
+  {
+    "name": "Yasulor",
+    "image": "img/yasulor.jpeg",
+    "darkLogo": false,
+    "work": "Product Video",
+    "description": {
+      "id": "Video produk kecantikan untuk Yasulor, bagian dari L’Oréal Group.",
+      "en": "Beauty product videos for Yasulor, part of the L’Oréal Group."
+    }
+  },
+  {
+    "name": "Yamaha",
+    "image": "img/yamaha.png",
+    "darkLogo": true,
+    "inset": true,
+    "description": {
+      "id": "Visual sinematik untuk Yamaha.",
+      "en": "Cinematic visuals for Yamaha."
+    },
+    "projects": {
+      "Content Edited": [
+        "Visual LED: Sameday Editing, Overture, Special Treatment, Credit Title, Sponsor Promotions",
+        "Social Media Promotion",
+        "Visual Booth / Gate in Venue Event",
+        "Youtube Official New Live Entertainment: After Movie, Recap, BTS, Special Content"
+      ],
+      "Events": [
+        "36th Anniversary Special Concert of Kahitna",
+        "60th Journey of TVRI",
+        "Wattr World (Netherlands)",
+        "Birukan Langit Indonesia Festival",
+        "Noah DekadeXperience",
+        "JISPHORIA",
+        "Pengabdi Pesta vol.2",
+        "YPI Press Conference Ms.Cindy May Mc Guire",
+        "25th SNJ First Viewing Circus Concerto",
+        "Jakarta Concert Week",
+        "Yovie Widianto Billion Songs Concert",
+        "New Live Show",
+        "50th HUT KNPI",
+        "Circus Concerto feat Noah",
+        "Circus Concerto feat BCL",
+        "Pengabdi Pesta Vol.3",
+        "26th AMI AWARDS"
+      ]
+    }
+  },
+  {
+    "name": "BTPN",
+    "image": "img/btpn.svg.png",
+    "darkLogo": false,
+    "inset": true,
+    "description": {
+      "id": "Video kampanye promosi dan konten digital marketing untuk Bank BTPN.",
+      "en": "Promotional campaign videos and digital marketing content for Bank BTPN."
+    }
+  },
+  {
+    "name": "Lucy In The Sky",
+    "image": "img/lucy.png",
+    "darkLogo": false,
+    "description": {
+      "id": "Video promosi dan konten media sosial untuk restoran rooftop Lucy In The Sky.",
+      "en": "Promotional videos and social media content for the rooftop restaurant Lucy In The Sky."
+    }
+  },
+  {
+    "name": "Bond",
+    "image": "img/bond.jpg",
+    "darkLogo": true,
+    "description": {
+      "id": "Konten promosi untuk brand lifestyle dan fashion Bond.",
+      "en": "Promotional content for the lifestyle and fashion brand Bond."
+    }
+  },
+  {
+    "name": "Araya",
+    "image": "img/araya.png",
+    "darkLogo": true,
+    "description": {
+      "id": "Konten visual dan video promosi untuk produk premium Araya.",
+      "en": "Visual content and promotional videos for Araya's premium products."
+    }
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": {
+    "open": "Buka chat",
+    "close": "Tutup chat",
+    "title": "Asisten RTSPROJECTS",
+    "status": "Jawaban otomatis",
+    "welcome": "Halo! Saya asisten otomatis RTSPROJECTS. Silakan tanya soal layanan, biaya, atau cara memulai proyek.",
+    "placeholder": "Tulis pertanyaan Anda",
+    "send": "Kirim",
+    "clear": "Mulai ulang",
+    "whatsapp": "Tanya tim lewat WhatsApp",
+    "service-link": "Lihat {service}",
+    "whatsapp-message": "Halo RTSPROJECTS, saya ingin bertanya: {question}",
+    "suggestions": [
+      "Layanan apa saja yang tersedia?",
+      "Berapa biayanya?",
+      "Berapa lama pengerjaannya?",
+      "Bagaimana cara memulai proyek?",
+      "Siapa saja klien RTSPROJECTS?",
+      "Berapa kali revisi yang didapat?"
+    ],
+    "feature-answer": "{title}: ini yang bisa kami kerjakan untuk Anda.",
+    "answers": {
+      "greeting": "Halo! Ada yang bisa saya bantu? Anda bisa bertanya soal layanan, biaya, atau cara memulai proyek.",
+      "thanks": "Sama-sama! Kalau ada pertanyaan lain, tulis saja di sini.",
+      "about": "RTSPROJECTS adalah digital creative & technology studio. Kami mengerjakan ide dan produksi konten, editing, serta digitalisasi sistem di satu studio.",
+      "services": "Kami punya dua layanan utama:",
+      "price": "Biayanya tergantung kebutuhan dan cakupan proyek Anda. Ceritakan kebutuhannya ke tim kami. Konsultasi awal gratis.",
+      "duration": "Lama pengerjaan tergantung cakupan proyek. Jadwalnya disepakati bersama sebelum pengerjaan dimulai.",
+      "start": "Ceritakan kebutuhan Anda ke tim kami lewat WhatsApp. Kami bantu menentukan langkah pertamanya, dan konsultasi awal gratis.",
+      "contact": "Anda bisa langsung berbicara dengan tim kami lewat WhatsApp.",
+      "support": "Kami siap dihubungi 24/7 selama proyek Anda berjalan.",
+      "clients": "Beberapa klien yang mempercayai kami:",
+      "tools": "Ini tools dan teknologi yang kami pakai:",
+      "ask-team": "Untuk yang satu ini, saya belum punya informasi pastinya. Tim kami bisa menjawabnya langsung lewat WhatsApp.",
+      "unknown": "Maaf, saya belum bisa menjawab pertanyaan itu. Coba tulis dengan kata lain, atau tanyakan langsung ke tim kami."
+    }
+  },
+  "en": {
+    "open": "Open chat",
+    "close": "Close chat",
+    "title": "RTSPROJECTS Assistant",
+    "status": "Automated answers",
+    "welcome": "Hello! I'm the RTSPROJECTS automated assistant. Ask me about our services, pricing, or how to start a project.",
+    "placeholder": "Type your question",
+    "send": "Send",
+    "clear": "Start over",
+    "whatsapp": "Ask the team on WhatsApp",
+    "service-link": "See {service}",
+    "whatsapp-message": "Hello RTSPROJECTS, I have a question: {question}",
+    "suggestions": [
+      "What services do you offer?",
+      "How much does it cost?",
+      "How long does it take?",
+      "How do I start a project?",
+      "Who are your clients?",
+      "How many revisions are included?"
+    ],
+    "feature-answer": "{title}: here is what we can do for you.",
+    "answers": {
+      "greeting": "Hello! How can I help? You can ask about our services, pricing, or how to start a project.",
+      "thanks": "You're welcome! If you have another question, just type it here.",
+      "about": "RTSPROJECTS is a digital creative & technology studio. We handle content ideas and production, editing, and system digitalization in one studio.",
+      "services": "We have two main services:",
+      "price": "The cost depends on your needs and the scope of the project. Tell our team what you need. The first consultation is free.",
+      "duration": "It depends on the scope of the project. We agree on the timeline with you before work begins.",
+      "start": "Tell our team what you need on WhatsApp. We help you work out the first step, and the first consultation is free.",
+      "contact": "You can talk to our team directly on WhatsApp.",
+      "support": "We are reachable 24/7 for as long as your project runs.",
+      "clients": "Some of the clients who trust us:",
+      "tools": "These are the tools and technologies we use:",
+      "ask-team": "I don't have confirmed information about that. Our team can answer you directly on WhatsApp.",
+      "unknown": "Sorry, I can't answer that one yet. Try different words, or ask our team directly."
+    }
+  }
+}

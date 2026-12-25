@@ -1,0 +1,32 @@
+{
+  "id": {
+    "nav-about": "Tentang",
+    "nav-services": "Layanan",
+    "nav-clients": "Klien",
+    "nav-contact": "Kontak",
+    "cta": "Start a Project",
+    "footer-about": "Digital creative & technology studio untuk ide dan produksi konten, editing, serta digitalisasi sistem.",
+    "footer-explore": "Jelajahi",
+    "footer-services": "Layanan",
+    "footer-copyright": "© 2025 RTSPROJECTS. Seluruh hak cipta dilindungi.",
+    "skip": "Lewati ke konten",
+    "menu": "Menu",
+    "language": "Bahasa",
+    "to-top": "Kembali ke atas"
+  },
+  "en": {
+    "nav-about": "About",
+    "nav-services": "Services",
+    "nav-clients": "Clients",
+    "nav-contact": "Contact",
+    "cta": "Start a Project",
+    "footer-about": "A digital creative & technology studio for content ideas and production, editing, and system digitalization.",
+    "footer-explore": "Explore",
+    "footer-services": "Services",
+    "footer-copyright": "© 2025 RTSPROJECTS. All rights reserved.",
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "language": "Language",
+    "to-top": "Back to top"
+  }
+}

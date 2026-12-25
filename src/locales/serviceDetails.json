@@ -1,0 +1,404 @@
+{
+  "id": {
+    "video-editor": {
+      "title": "Creative Content Production",
+      "description": "Membantu Anda dari mencari ide konten, menyusun konsep, dan pengambilan video sampai editing, color grading, dan motion graphics. Hasilnya konten yang siap tayang.",
+      "features": [
+        {
+          "topic": "content",
+          "title": "Ide & produksi",
+          "icon": "fa-lightbulb",
+          "items": [
+            "Ide & konsep konten",
+            "Bantuan storyboard",
+            "Pengambilan video",
+            "Konten untuk media sosial"
+          ]
+        },
+        {
+          "topic": "editing",
+          "title": "Editing",
+          "icon": "fa-scissors",
+          "items": [
+            "Editing sinematik",
+            "Color grading",
+            "Sound design"
+          ]
+        },
+        {
+          "topic": "visuals",
+          "title": "Visual & hasil akhir",
+          "icon": "fa-wand-magic-sparkles",
+          "items": [
+            "Motion graphics",
+            "Visual effects",
+            "Resolusi 4K",
+            "Beragam format output"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "topic": "formats",
+          "question": "Format video apa saja yang bisa digunakan?",
+          "answer": "Kami menerima format umum seperti MP4, MOV, dan AVI, serta format profesional seperti ProRes dan DNxHD."
+        },
+        {
+          "topic": "revisions",
+          "question": "Berapa kali revisi yang didapat?",
+          "answer": "Tanpa batas, sampai Anda puas dengan hasil akhirnya."
+        },
+        {
+          "topic": "raw-files",
+          "question": "Apakah file mentah proyek bisa diminta?",
+          "answer": "Bisa, dengan biaya tambahan."
+        }
+      ],
+      "tools": [
+        {
+          "name": "Premiere Pro",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg"
+        },
+        {
+          "name": "After Effects",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg"
+        },
+        {
+          "name": "DaVinci Resolve"
+        },
+        {
+          "name": "Audition"
+        },
+        {
+          "name": "Photoshop",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg"
+        }
+      ]
+    },
+    "web-app": {
+      "title": "Digital Systems & Solutions",
+      "description": "Mendigitalkan sistem dan alur kerja bisnis Anda lewat aplikasi web, aplikasi mobile, dan website, supaya pekerjaan lebih efisien, terstruktur, dan produktif.",
+      "features": [
+        {
+          "topic": "website",
+          "title": "Website",
+          "icon": "fa-globe",
+          "items": [
+            "Website bisnis & personal brand",
+            "Desain sesuai identitas brand",
+            "Tampilan responsif",
+            "Struktur ramah SEO",
+            "Integrasi kontak & WhatsApp"
+          ]
+        },
+        {
+          "topic": "mobile",
+          "title": "Aplikasi mobile",
+          "icon": "fa-mobile-screen",
+          "items": [
+            "Aplikasi mobile kustom",
+            "Desain UI/UX untuk ponsel",
+            "Autentikasi pengguna",
+            "Pengembangan API"
+          ]
+        },
+        {
+          "topic": "system",
+          "title": "Sistem & aplikasi web",
+          "icon": "fa-layer-group",
+          "items": [
+            "Aplikasi web kustom",
+            "Dashboard admin",
+            "Integrasi database",
+            "Optimasi keamanan",
+            "Dukungan pemeliharaan"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "topic": "mobile",
+          "question": "Apakah bisa membuat aplikasi mobile?",
+          "answer": "Bisa. Kami membangun aplikasi mobile, website, dan sistem web, termasuk API yang menghubungkan semuanya."
+        },
+        {
+          "topic": "difference",
+          "question": "Apa bedanya website, aplikasi mobile, dan sistem digital?",
+          "answer": "Website memperkenalkan brand Anda kepada publik. Aplikasi mobile memberi pengguna akses langsung dari ponsel. Sistem digital mendukung pekerjaan di dalam bisnis, seperti dashboard dan pengelolaan data."
+        },
+        {
+          "topic": "maintenance",
+          "question": "Apakah ada biaya maintenance?",
+          "answer": "Maintenance gratis selama 3 bulan pertama setelah peluncuran."
+        }
+      ],
+      "tools": [
+        {
+          "name": "HTML",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+        },
+        {
+          "name": "CSS",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+        },
+        {
+          "name": "React",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+        },
+        {
+          "name": "PHP",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+        },
+        {
+          "name": "Laravel",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+        },
+        {
+          "name": "Node.js",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+        },
+        {
+          "name": "Java",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+        },
+        {
+          "name": "Spring Boot",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"
+        },
+        {
+          "name": "Flutter",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+        },
+        {
+          "name": "Kotlin",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+        },
+        {
+          "name": "MySQL",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+        },
+        {
+          "name": "Firebase",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg"
+        },
+        {
+          "name": "Docker",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+        }
+      ]
+    }
+  },
+  "en": {
+    "video-editor": {
+      "title": "Creative Content Production",
+      "description": "We help from finding the content idea, shaping the concept, and filming to editing, color grading, and motion graphics. You get content that is ready to publish.",
+      "features": [
+        {
+          "topic": "content",
+          "title": "Ideas & production",
+          "icon": "fa-lightbulb",
+          "items": [
+            "Content ideas & concepts",
+            "Storyboard assistance",
+            "Filming",
+            "Social media content"
+          ]
+        },
+        {
+          "topic": "editing",
+          "title": "Editing",
+          "icon": "fa-scissors",
+          "items": [
+            "Cinematic editing",
+            "Color grading",
+            "Sound design"
+          ]
+        },
+        {
+          "topic": "visuals",
+          "title": "Visuals & final output",
+          "icon": "fa-wand-magic-sparkles",
+          "items": [
+            "Motion graphics",
+            "Visual effects",
+            "4K resolution",
+            "Multiple output formats"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "topic": "formats",
+          "question": "What video formats can be used?",
+          "answer": "We support all major formats such as MP4, MOV, AVI, as well as professional formats like ProRes and DNxHD."
+        },
+        {
+          "topic": "revisions",
+          "question": "How many revisions are included?",
+          "answer": "We provide unlimited revisions until you are satisfied with the final result."
+        },
+        {
+          "topic": "raw-files",
+          "question": "Can I get the raw project files?",
+          "answer": "Yes, raw project files can be provided upon request for an additional fee."
+        }
+      ],
+      "tools": [
+        {
+          "name": "Premiere Pro",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg"
+        },
+        {
+          "name": "After Effects",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg"
+        },
+        {
+          "name": "DaVinci Resolve"
+        },
+        {
+          "name": "Audition"
+        },
+        {
+          "name": "Photoshop",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg"
+        }
+      ]
+    },
+    "web-app": {
+      "title": "Digital Systems & Solutions",
+      "description": "Digitalizing your systems and workflows through web apps, mobile apps, and websites, so work becomes more efficient, structured, and productive.",
+      "features": [
+        {
+          "topic": "website",
+          "title": "Websites",
+          "icon": "fa-globe",
+          "items": [
+            "Business & personal brand websites",
+            "Design built on your brand identity",
+            "Responsive layouts",
+            "SEO-friendly structure",
+            "Contact & WhatsApp integration"
+          ]
+        },
+        {
+          "topic": "mobile",
+          "title": "Mobile apps",
+          "icon": "fa-mobile-screen",
+          "items": [
+            "Custom mobile applications",
+            "UI/UX design for phones",
+            "User authentication",
+            "API development"
+          ]
+        },
+        {
+          "topic": "system",
+          "title": "Systems & web apps",
+          "icon": "fa-layer-group",
+          "items": [
+            "Custom web applications",
+            "Admin dashboard",
+            "Database integration",
+            "Security optimization",
+            "Maintenance support"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "topic": "mobile",
+          "question": "Do you build mobile apps?",
+          "answer": "Yes. We build mobile apps, websites, and web systems, including the API that connects them."
+        },
+        {
+          "topic": "difference",
+          "question": "What is the difference between a website, a mobile app, and a digital system?",
+          "answer": "A website introduces your brand to the public. A mobile app gives users direct access from their phones. A digital system supports the work inside your business, such as dashboards and data management."
+        },
+        {
+          "topic": "maintenance",
+          "question": "Is there a maintenance fee?",
+          "answer": "We provide a free maintenance package for the first 3 months after launch."
+        }
+      ],
+      "tools": [
+        {
+          "name": "HTML",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+        },
+        {
+          "name": "CSS",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+        },
+        {
+          "name": "React",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+        },
+        {
+          "name": "PHP",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+        },
+        {
+          "name": "Laravel",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+        },
+        {
+          "name": "Node.js",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+        },
+        {
+          "name": "Java",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+        },
+        {
+          "name": "Spring Boot",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"
+        },
+        {
+          "name": "Flutter",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+        },
+        {
+          "name": "Kotlin",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+        },
+        {
+          "name": "MySQL",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+        },
+        {
+          "name": "Firebase",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg"
+        },
+        {
+          "name": "Docker",
+          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+        }
+      ]
+    }
+  }
+}

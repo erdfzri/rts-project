@@ -1,0 +1,34 @@
+{
+  "id": {
+    "hero-order": "Start a Project",
+    "switch-label": "Pilih layanan",
+    "features-title": "Yang Anda dapatkan",
+    "tools-title": "Tools & teknologi",
+    "faq-title": "Pertanyaan umum",
+    "highlight-fast-delivery": "Tepat waktu",
+    "highlight-fast-delivery-desc": "Proyek selesai sesuai jadwal yang disepakati.",
+    "highlight-unlimited-revisions": "Revisi tanpa batas",
+    "highlight-unlimited-revisions-desc": "Kami menyempurnakan sampai Anda puas dengan hasilnya.",
+    "highlight-support": "Dukungan 24/7",
+    "highlight-support-desc": "Kami siap dihubungi selama proyek berjalan.",
+    "cta-title": "Punya proyek yang ingin diwujudkan?",
+    "cta-description": "Ceritakan kebutuhan Anda. Konsultasi awal gratis.",
+    "cta-button": "Start a Project"
+  },
+  "en": {
+    "hero-order": "Start a Project",
+    "switch-label": "Choose a service",
+    "features-title": "What you get",
+    "tools-title": "Tools & technology",
+    "faq-title": "Common questions",
+    "highlight-fast-delivery": "On schedule",
+    "highlight-fast-delivery-desc": "Projects are completed on the agreed timeline.",
+    "highlight-unlimited-revisions": "Unlimited revisions",
+    "highlight-unlimited-revisions-desc": "We refine until you are happy with the result.",
+    "highlight-support": "24/7 support",
+    "highlight-support-desc": "We are reachable for as long as the project runs.",
+    "cta-title": "Have a project in mind?",
+    "cta-description": "Tell us what you need. The first consultation is free.",
+    "cta-button": "Start a Project"
+  }
+}
