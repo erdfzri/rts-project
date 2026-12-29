@@ -13,6 +13,7 @@ export default defineConfig({
       input: {
         home: page('./index.html'),
         services: page('./services.html'),
+        admin: page('./admin.html'),
       },
     },
   },

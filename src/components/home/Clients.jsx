@@ -1,7 +1,9 @@
-import clients from '../../data/clients.json';
+import { useSiteData } from '../../lib/siteData';
 import ClientLogo from './ClientLogo';
 
 export default function Clients({ t }) {
+  const { clients } = useSiteData();
+
   return (
     <section id="clients" className="section">
       <div className="container">

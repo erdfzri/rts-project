@@ -1,8 +1,8 @@
-import clients from '../data/clients.json';
 import { CHAT_TOPICS, FOLLOW_UPS, LANGUAGE_WORDS, PAGE_SUGGESTIONS } from '../data/chatTopics';
 import { SERVICE_IDS } from '../data/services';
 import texts from '../locales/chatbot.json';
 import details from '../locales/serviceDetails.json';
+import { getSiteData } from './siteData';
 
 const MIN_TYPO_LENGTH = 5;
 
@@ -124,7 +124,7 @@ function listFor(topic, lang, feature) {
     case 'services':
       return SERVICE_IDS.map((id) => details[lang][id].title);
     case 'clients':
-      return clients.map(({ name }) => name);
+      return getSiteData().clients.map(({ name }) => name);
     case 'tools':
       return SERVICE_IDS.map((id) => {
         const { title, tools } = details[lang][id];

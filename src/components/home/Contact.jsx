@@ -1,13 +1,15 @@
-import { SOCIALS, WHATSAPP_URL, whatsappLink } from '../../data/contact';
+import { SOCIALS, whatsappLink, whatsappUrl } from '../../data/contact';
 import { SERVICE_IDS } from '../../data/services';
-
-const socials = [
-  { name: 'WhatsApp', icon: 'fa-whatsapp', url: WHATSAPP_URL },
-  ...SOCIALS.filter(({ url }) => url),
-];
+import { useSiteData } from '../../lib/siteData';
 
 export default function Contact({ t }) {
-  // There is no backend: the form only composes a WhatsApp message.
+  const { settings } = useSiteData();
+  const socials = [
+    { name: 'WhatsApp', icon: 'fa-whatsapp', url: whatsappUrl() },
+    ...SOCIALS.map((social) => ({ ...social, url: settings[social.field] })).filter(({ url }) => url),
+  ];
+
+  // The form only composes a WhatsApp message; nothing is stored.
   const openWhatsApp = (event) => {
     event.preventDefault();
     const data = new FormData(event.currentTarget);

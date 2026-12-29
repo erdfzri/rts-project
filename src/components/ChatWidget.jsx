@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { whatsappLink } from '../data/contact';
 import { firstSuggestions, getReplies } from '../lib/chatbot';
+import { useSiteData } from '../lib/siteData';
 import texts from '../locales/chatbot.json';
 import details from '../locales/serviceDetails.json';
 
@@ -62,6 +63,7 @@ function Reply({ reply }) {
  */
 export default function ChatWidget({ lang, serviceId }) {
   const t = texts[lang];
+  useSiteData(); // the client list and WhatsApp number in the replies
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState(readMessages);
   const [typing, setTyping] = useState(false);

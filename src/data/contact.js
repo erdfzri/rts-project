@@ -1,12 +1,14 @@
-export const WHATSAPP_URL = 'https://wa.me/6285693381217';
+import { getSiteData } from '../lib/siteData';
+
+export const whatsappUrl = () => `https://wa.me/${getSiteData().settings.whatsapp_number}`;
 
 /** WhatsApp chat with `text` already typed in. */
-export const whatsappLink = (text) => `${WHATSAPP_URL}?text=${encodeURIComponent(text)}`;
+export const whatsappLink = (text) => `${whatsappUrl()}?text=${encodeURIComponent(text)}`;
 
-/** Fill in a `url` to show that icon in the contact section. */
+/** Links are set on the admin page; `field` is the column in site_settings. */
 export const SOCIALS = [
-  { name: 'Instagram', icon: 'fa-instagram', url: '' },
-  { name: 'YouTube', icon: 'fa-youtube', url: '' },
-  { name: 'TikTok', icon: 'fa-tiktok', url: '' },
-  { name: 'LinkedIn', icon: 'fa-linkedin', url: '' },
+  { name: 'Instagram', icon: 'fa-instagram', field: 'instagram_url' },
+  { name: 'YouTube', icon: 'fa-youtube', field: 'youtube_url' },
+  { name: 'TikTok', icon: 'fa-tiktok', field: 'tiktok_url' },
+  { name: 'LinkedIn', icon: 'fa-linkedin', field: 'linkedin_url' },
 ];
